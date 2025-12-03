@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hey, I'm, Jamie
 
-<!--
-**battlej07/battlej07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineering apprentice at **Roche Diagnostics**, currently working with **.NET/C#** and learning **Rust** on the side.
 
-Here are some ideas to get you started:
+I enjoy building backend systems, experimenting with Linux, and exploring new tools and languages.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:**
+- .NET/C#
+- Go
+- Rust (learning)
+- Linux
+
+**Outside of coding:**
+I love concerts, metal music and customizing my Linux setup way too much.
