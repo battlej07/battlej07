@@ -7,8 +7,8 @@ I enjoy building backend systems, experimenting with Linux, and exploring new to
 **Tech I use:**
 - .NET/C#
 - Go
-- Rust (learning)
+- Rust
 - Linux
 
 **Outside of coding:**
-I love concerts, metal music and customizing my Linux setup way too much.
+I love concerts, metal music and customizing my Linux setup.
